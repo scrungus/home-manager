@@ -97,3 +97,9 @@ zellij list-sessions
 ```
 
 This clears sessions and keeps the Home Manager settings.
+
+## Portable Codex profiles
+
+Import `homeManagerModules.homelab-local` or `homeManagerModules.cloud-codex` from this flake to install a reference template for that environment. Both imports are optional. The example appears under `$XDG_DATA_HOME/codex-profiles/<profile>/AGENTS.example.md` (normally under `~/.local/share`). Review it and choose any instructions you want in a project. Importing a module leaves the active Codex configuration alone.
+
+These sanitized starter templates capture portable working practices. Keep host settings, SSH setup, session history, account configuration and private project context local. The existing `agent-tools` module remains available separately for users who want its configured instructions and skills.
